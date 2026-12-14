@@ -52,7 +52,7 @@ Download the installer for your system from the [latest release](https://github.
 | Linux x64 or ARM64: Fedora, openSUSE… | `4dj-<version>-1.x86_64.rpm` or `.aarch64.rpm` | Open it with your software installer, or `sudo dnf install ./4dj-<version>-1.x86_64.rpm` (`.aarch64.rpm` on ARM). |
 | Linux x64 or ARM64: any distribution | `4DJ-<version>-linux-x86_64.AppImage` or `-aarch64.AppImage` | Make it executable (Properties → Allow executing) and open it. |
 
-On first start the **Setup Assistant** asks for three things: the sound card, your music folders and how many decks you want. Coming from another DJ app? **Import collection…** in the browser (rekordbox, Serato, VirtualDJ or collection.nml) brings in your tracks with their BPM, keys, beatgrids, hotcues, ratings and playlists. The files are only read, never changed.
+On first start the **Setup Assistant** asks for three things: the sound card, your music folders and how many decks you want. Coming from another DJ app? **Import collection…** in the browser (rekordbox, also straight from a USB drive exported for CDJs, Serato, VirtualDJ or collection.nml) brings in your tracks with their BPM, keys, beatgrids (dynamic ones too), hotcues and memory cues with their colours, ratings and playlists. The files are only read, never changed.
 
 ## System requirements
 
@@ -75,7 +75,7 @@ For every system:
 ### Decks
 - 2 or 4 decks. Play, CUE (hold to preview, like a CDJ), 8 hotcues per track, loops from 1/2 to 32 beats, beatjump, Slip mode and reverse.
 - Tempo fader with key lock, a KEY knob for ±12 semitones, and SYNC (Beat Sync or Tempo Sync).
-- Scratch and nudge by dragging the waveform. Colour waveforms with zoom, overview, cue and loop markers, and a warning before the end of the track.
+- Scratch and nudge by dragging the waveform. Colour waveforms with zoom (linked across decks if you like), overview, coloured cue and loop markers, and a warning before the end of the track. Tracks whose tempo changes keep their **dynamic beatgrid**.
 - A **phase meter** over each waveform shows how far the beats are from the other deck's: mixing by hand, keep the bar in the middle (it turns green when they are in time).
 
 ### StemX: stems on your computer
@@ -97,7 +97,7 @@ For every system:
 - Track Collection, playlists, History, music folders and an **Explorer** for every folder and drive of your computer.
 - Instant search, sorting, ratings, multiple selection, keys in Camelot, Open Key or musical notation, coloured by how they mix.
 - **Smart Playlists** fill themselves from rules: BPM 124–128, Key 8A or the keys that mix with it, 4 stars or more, genre, added in the last 30 days, never played… with a live count while you edit.
-- **Import collection…** brings your collection from **rekordbox** (XML export: File > Export Collection in xml format; rekordbox's own database is encrypted), **Serato** (the `_Serato_` folders in Music and on drives: crates, plus hotcues, loops and beatgrids from the files), **VirtualDJ** (database.xml and its playlists) and **collection.nml** files. Files are only read; tracks already in 4DJ are updated, not duplicated; playlists go in a folder named after the app.
+- **Import collection…** brings your collection from **rekordbox** (a USB drive exported for CDJs is read as it is, with no XML; or the XML export: File > Export Collection in xml format), **Serato** (the `_Serato_` folders in Music and on drives: crates and Smart Crates, plus hotcues with their colours, loops and beatgrids from the files, also from files prepared by old versions), **VirtualDJ** (database.xml and its playlists) and **collection.nml** files. Files are only read; tracks already in 4DJ are updated, not duplicated; playlists go in a folder named after the app.
 - Your audio files are never modified.
 
 ### Safe sets
@@ -112,7 +112,7 @@ For every system:
 
 ### Inputs, timecode and sync
 - **Live Input** decks: a turntable or a CDJ through a deck's EQ, filter, FX and fader.
-- **Timecode**: control vinyl or CDs (2 kHz or 1 kHz carrier) move the track (relative mode).
+- **Timecode**: control vinyl or CDs (1 kHz, 2 kHz, 2.5 kHz vinyl or 3 kHz CD carrier) move the track. In **absolute mode** (1 kHz records and CDs, 2 kHz records) dropping the needle moves the track to the same place. A steady pitch with any audio buffer, and a notice when a deck's signal looks like other media.
 - **MIDI clock** out to drum machines and other gear, or in to follow them.
 
 ### Consoles and tablet
@@ -218,7 +218,7 @@ On Windows and Linux, ⌘ is Ctrl. Press **?** in 4DJ for the full list.
 
 **Where are my recordings?** In Music/4DJ Recordings, or the folder chosen in **Settings → Recording → Mix Recorder**.
 
-**Can I bring my collection from another DJ app?** Yes: **Import collection…** in the browser reads rekordbox (XML export), Serato, VirtualDJ and collection.nml files, with BPM, keys, beatgrids, hotcues, ratings and playlists. The files are only read, never changed.
+**Can I bring my collection from another DJ app?** Yes: **Import collection…** in the browser reads rekordbox (USB drives exported for CDJs, or the XML export), Serato, VirtualDJ and collection.nml files, with BPM, keys, beatgrids, hotcues and memory cues with their colours, ratings and playlists. The files are only read, never changed.
 
 ---
 

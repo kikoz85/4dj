@@ -52,7 +52,7 @@ Scarica l'installer per il tuo sistema dall'[ultima release](https://github.com/
 | Linux x64 o ARM64: Fedora, openSUSE… | `4dj-<versione>-1.x86_64.rpm` o `.aarch64.rpm` | Aprilo con il programma di installazione, oppure `sudo dnf install ./4dj-<versione>-1.x86_64.rpm` (`.aarch64.rpm` su ARM). |
 | Linux x64 o ARM64: qualsiasi distribuzione | `4DJ-<versione>-linux-x86_64.AppImage` o `-aarch64.AppImage` | Rendilo eseguibile (Proprietà → Consenti l'esecuzione) e aprilo. |
 
-Al primo avvio l'**Assistente di configurazione** chiede tre cose: la scheda audio, le cartelle della tua musica e quanti deck vuoi. Vieni da un'altra app per DJ? **Importa collezione…** nel browser (rekordbox, Serato, VirtualDJ o collection.nml) porta le tue tracce con BPM, tonalità, beatgrid, hotcue, valutazioni e playlist. I file vengono solo letti, mai modificati.
+Al primo avvio l'**Assistente di configurazione** chiede tre cose: la scheda audio, le cartelle della tua musica e quanti deck vuoi. Vieni da un'altra app per DJ? **Importa collezione…** nel browser (rekordbox, anche direttamente da una chiavetta USB esportata per i CDJ, Serato, VirtualDJ o collection.nml) porta le tue tracce con BPM, tonalità, beatgrid (anche dinamiche), hotcue e memory cue con i loro colori, valutazioni e playlist. I file vengono solo letti, mai modificati.
 
 ## Requisiti di sistema
 
@@ -75,7 +75,7 @@ Per tutti i sistemi:
 ### Deck
 - 2 o 4 deck. Play, CUE (tenuto: anteprima, come un CDJ), 8 hotcue per traccia, loop da 1/2 a 32 battute, beatjump, Slip mode e reverse.
 - Tempo fader con key lock, manopola KEY per ±12 semitoni, e SYNC (Beat Sync o Tempo Sync).
-- Scratch e nudge trascinando la waveform. Waveform a colori con zoom, overview, segni di cue e loop, e avviso prima della fine della traccia.
+- Scratch e nudge trascinando la waveform. Waveform a colori con zoom (anche collegato tra i deck), overview, segni di cue e loop colorati, e avviso prima della fine della traccia. Le tracce con il tempo che cambia mantengono la loro **beatgrid dinamica**.
 - Un **phase meter** sopra ogni waveform mostra quanto le battute sono lontane da quelle dell'altro deck: mixando a mano, tieni la barra al centro (diventa verde quando sono a tempo).
 
 ### StemX: stem sul tuo computer
@@ -97,7 +97,7 @@ Per tutti i sistemi:
 - Track Collection, playlist, History, cartelle di musica e un **Explorer** per tutte le cartelle e i dischi del computer.
 - Ricerca istantanea, ordinamento, valutazioni, selezione multipla, tonalità in Camelot, Open Key o notazione musicale, colorate in base a quanto si mixano.
 - Le **Smart Playlist** si riempiono da sole seguendo delle regole: BPM 124–128, Key 8A o le key che si mixano con essa, 4 stelle o più, genere, aggiunti negli ultimi 30 giorni, mai suonati… con il conteggio dei brani che si aggiorna mentre le scrivi.
-- **Importa collezione…** porta la tua collezione da **rekordbox** (esportazione XML: File > Esporta collezione in formato xml; il database di rekordbox è cifrato), **Serato** (le cartelle `_Serato_` in Musica e sui dischi: crate, più hotcue, loop e beatgrid dai file), **VirtualDJ** (database.xml e le sue playlist) e dai file **collection.nml**. I file vengono solo letti; i brani già presenti in 4DJ vengono aggiornati, non duplicati; le playlist finiscono in una cartella con il nome dell'app.
+- **Importa collezione…** porta la tua collezione da **rekordbox** (una chiavetta USB esportata per i CDJ si legge così com'è, senza XML; oppure l'esportazione XML: File > Esporta collezione in formato xml), **Serato** (le cartelle `_Serato_` in Musica e sui dischi: crate e Smart Crate, più hotcue con i loro colori, loop e beatgrid dai file, anche da file preparati con versioni vecchie), **VirtualDJ** (database.xml e le sue playlist) e dai file **collection.nml**. I file vengono solo letti; i brani già presenti in 4DJ vengono aggiornati, non duplicati; le playlist finiscono in una cartella con il nome dell'app.
 - I tuoi file audio non vengono mai modificati.
 
 ### Set sicuri
@@ -112,7 +112,7 @@ Per tutti i sistemi:
 
 ### Ingressi, timecode e sync
 - Deck **Live Input**: un giradischi o un CDJ attraverso EQ, filtro, FX e fader di un deck.
-- **Timecode**: vinili o CD di controllo (portante a 2 kHz o 1 kHz) muovono la traccia (modalità relativa).
+- **Timecode**: vinili o CD di controllo (portante a 1 kHz, 2 kHz, vinile a 2,5 kHz o CD a 3 kHz) muovono la traccia. In **modalità assoluta** (dischi e CD a 1 kHz, dischi a 2 kHz) appoggiando la puntina la traccia va nello stesso punto. Pitch stabile con qualunque buffer audio, e un avviso quando il segnale di un deck sembra un altro supporto.
 - **MIDI clock** in uscita verso drum machine e altri strumenti, o in ingresso per seguirli.
 
 ### Console e tablet
@@ -218,7 +218,7 @@ Su Windows e Linux ⌘ è Ctrl. In 4DJ premi **?** per l'elenco completo.
 
 **Dove sono le mie registrazioni?** In Musica/4DJ Recordings, o nella cartella scelta in **Impostazioni → Registrazione → Mix Recorder**.
 
-**Posso portare la collezione da un'altra app per DJ?** Sì: **Importa collezione…** nel browser legge rekordbox (esportazione XML), Serato, VirtualDJ e i file collection.nml, con BPM, tonalità, beatgrid, hotcue, valutazioni e playlist. I file vengono solo letti, mai modificati.
+**Posso portare la collezione da un'altra app per DJ?** Sì: **Importa collezione…** nel browser legge rekordbox (chiavette USB esportate per i CDJ, o l'esportazione XML), Serato, VirtualDJ e i file collection.nml, con BPM, tonalità, beatgrid, hotcue e memory cue con i loro colori, valutazioni e playlist. I file vengono solo letti, mai modificati.
 
 ---
 
